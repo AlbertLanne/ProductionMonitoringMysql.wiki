@@ -22,7 +22,7 @@ et à distance.
 - repo/depo push/pull /bootstraper/ merge/fork:
 
 ---
-## I  Procedure Git push
+## I.  Procedure Git push
 | Commande | Effet | Commentaire | 
 | -------- | -------- | -------- |
 |   git pull   |   recup les modifs   |   Important 80% des pb sont à cause de l'oublie de cette commande   |
@@ -34,14 +34,14 @@ et à distance.
 
 
 
-## II Crée une branche
+## II. Crée une branche
 | Commande | Effet | Commentaire | 
 | -------- | -------- | -------- |
 |   git branch -a   |   Affiche toutes les branches (même remote)   |   Toujours être à jour avant et après git pull)   |
 |   git checkout -b nomBranch   |   Créer une nouvelle branche   |  -b pour crée une nouvelle branche    |
 |   git checkout nomBranch   |   Change vers la nouvelle branche créée   |  ( La commande du 1er push est un peu différente, git affichera la bonne syntaxe)     |
 
-## III Fusionner deux branche
+## III. Fusionner deux branche
 
 | Commande | Effet | Commentaire | 
 | -------- | -------- | -------- |
@@ -50,7 +50,7 @@ et à distance.
 | git checkout master | change vers master | branche qui vas être "écraser" |
 | git merge dev | merge "dev" à master | !! suivit d'un push!! |
 
-## IIII Autre commande utile
+## IIII. Autre commande utile
 | Commande | Effet | Commentaire | 
 | -------- | -------- | -------- |
 | git reset --hard | Réinitialisation totale de la branche git | Utile |
