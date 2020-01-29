@@ -10,7 +10,7 @@
     - II. Crée une branche.
     - III. Fusionner deux branche.
     - IIII. Autre commande utile
---
+
 ## Intro
 - Cette procédure nécessite d'avoir GIT et être connecté. Git est un logiciel de versioning. 
 Au travers de ce projet nous avons pus utiliser en profondeur cette outil pour coder en équipe
@@ -19,7 +19,8 @@ et à distance.
 ---
 
 ## Vocabulaire
-- repo/depo push/pull /bootstraper/ merge/fork:
+- repo : En français c'est un depo (depo git). Qui a un .git dans le dossier.
+- push : Permet de push vers le serveur/pull /bootstraper/ merge/fork:
 
 ---
 ## I.  Procedure Git push
