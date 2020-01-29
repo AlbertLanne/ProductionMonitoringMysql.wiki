@@ -26,12 +26,18 @@
 
 ![](Script1.png)
 [[assets/Script1.png]]
+
+
  2)	Allez dans le fichier de configuration nodejs(package.json).
  3)	Cliquer sur le bouton vert puis "edit start" et "edit serve".
  4)	Vous pouvez maintenant utilisez les boutons start et serve.
- --
+
+
+
 ![](assets/Script2.png)
 [[assets/Script2.png]]
+
+ --
 
 ### 2eme méthode
  
