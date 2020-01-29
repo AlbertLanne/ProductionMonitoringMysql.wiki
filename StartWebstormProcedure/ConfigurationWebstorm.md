@@ -25,7 +25,7 @@
 1)  Click droit sur le projet du fichiers ouvrir avec webstorm.
 
 ![](Script1.png)
-
+[[assets/Script1.png]]
  2)	Allez dans le fichier de configuration nodejs(package.json).
  3)	Cliquer sur le bouton vert puis "edit start" et "edit serve".
  4)	Vous pouvez maintenant utilisez les boutons start et serve.
@@ -42,6 +42,7 @@
     vas automatiquement détecter les scripts du package.json, faire apply puis ok.
  --
 ![](ScriptBis2.png)
+[[assets/ScriptBis2.png]]
 
 - Stopper un procéssus.
 
@@ -63,7 +64,7 @@ Voir bug double service en cours.
 2. Allez dans git puis rollback.
 --
 ![](scriptRollback3.png)
-
+[[assets/scriptRollback3.png]]
  ## III Configurer des variables d’environnements pour coder en équipe.
 
 ```sh
@@ -81,7 +82,7 @@ var con = mysql.createConnection(process.env.DATABASE_URL);
 
 --
 ![](VarEnv_1.png)
-
+[[assets/VarEnv_1.png]]
 
 - Vérification de la modification du code avec git
 
@@ -130,6 +131,7 @@ Cette technologie ne remplace pas les diagrammes de classe.
 1.  Pour utilisez cette options faite un clique droit sur le fichiers puis diagrams. 
 --
 ![](diagram.png)
+[[assets/diagram.png]]
 
 - Evitez absolument de sélectionez le fichier node_modules car les 
 dépendances sont nombreuse.
