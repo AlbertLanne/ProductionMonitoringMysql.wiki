@@ -30,7 +30,7 @@
  3)	Cliquer sur le bouton vert puis "edit start" et "edit serve".
  4)	Vous pouvez maintenant utilisez les boutons start et serve.
  --
-![](Script2.png)
+![](assets/Script2.png)
 
 ### 2eme méthode
  
