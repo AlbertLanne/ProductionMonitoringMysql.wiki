@@ -31,6 +31,7 @@
  4)	Vous pouvez maintenant utilisez les boutons start et serve.
  --
 ![](assets/Script2.png)
+[[assets/Script2.png]]
 
 ### 2eme méthode
  
