@@ -123,7 +123,7 @@ https://securitytrails.com/blog/github-dorks
 https://www.google.com/search?q=bot+scan+github+for+aws+keys&rlz=1C1CHBF_frFR869FR869&oq=bot+scan+github+for+aws&aqs=chrome.1.69i57j33.6558j0j7&sourceid=chrome&ie=UTF-8
 
 
-  ## IIII Crée des graphiques (optionelle)
+  ## IIII Crée des graphiques (optionel)
   
 - Webstorm propose une technologie qui
 crée des diagrammes avec le inclusions des différents fichiers.
