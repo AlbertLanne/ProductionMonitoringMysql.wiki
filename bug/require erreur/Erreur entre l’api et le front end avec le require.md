@@ -4,8 +4,7 @@
 >end le (15/1/20) – (18/1/20).
 >
  
-![](requirebug.png)
-
+[[requirebug.png]]
 ```
 “Uncaught SyntaxError: Cannot use import statement outside a module” 
 ```
@@ -26,12 +25,11 @@ axios.get('http://localhost:4000/api/informations').then(resp => {
 
 -Résultat
 
-![](Image1.png)
-
+[[Image1.png]]
 
 
 ![](axios.png)
-
+[[axios.png]]
 Personne touché | temps perdu
 ------------ | -------------
 Albert | 8h
@@ -43,7 +41,7 @@ Alexis | 4h
 >(comme webpack). Mais nous avons plutot retirer browserify pour utiliser fetch en front end 
 >pour les requêtes front end - api
 >
-![](frontend.png)
+[[frontend.png]]
 - Le Data est bien présent sur la page web avec Browserify
 
 ---
